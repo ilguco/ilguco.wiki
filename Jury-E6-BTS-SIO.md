@@ -1,0 +1,1 @@
+Je m'appelle Amélia Pilou, j'ai 21 ans et ce site a pour vocation de me présenter en tant que personne, en tant qu'étudiante et candidate à l'obtention du BTS SIO (Services Informatiques aux Organisations) et en tant que future professionnelle de l'informatique. 
