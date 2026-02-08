@@ -4,5 +4,4 @@ Bonjour, je m'appelle Amélia Pilou. Ce Wiki accompagne mon portfolio et présen
 
 - [CV](CV)
 - [Projets](Projets)
-- [Jury E6 BTS SIO](Jury%20E6%20BTS%20SIO)
 - [Contact](Contact)
